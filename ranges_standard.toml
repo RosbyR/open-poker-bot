@@ -1,0 +1,51 @@
+# =====================================================================
+#  PREFLOP RANGES  (the "range" expert reads this file)
+#
+#  A standard 6-max, 100bb-deep chart in the shape of common solver-based
+#  raise-first-in charts (UTG 18%, HJ 24%, CO 33%, BTN 48%, SB 38% of hands,
+#  at the looser end of the usual spread).
+#  Edit freely.
+#
+#  The range is a SUGGESTION, not a hard gate: it is one expert in the
+#  vote, with a larger prior weight (EXPERT_PRIOR["range"] in config.py).
+#
+#  Notation (comma separated):
+#    QQ  one pair     22+  all pairs     AKs / AKo / AK (both)
+#    ATs+  = ATs AJs AQs AKs      KTo+ = KTo KJo KQo
+#    A2s-A5s  dash range          77-TT  pair dash range
+#
+#  Positions (6-max): UTG HJ CO BTN SB BB. With fewer players seated the
+#  earliest positions disappear first (5-handed: no UTG, etc.).
+#  "default" is used for any position not listed in a section.
+#
+#  Check what a range covers with:  python -m strategy.ranges ranges.toml
+# =====================================================================
+
+[open]   # raise first in (no raise yet; limpers ignored), otherwise fold/check
+UTG = "55+, A2s+, K9s+, Q9s+, J9s+, T9s, 98s, 87s, 76s, ATo+, KJo+, QJo"
+HJ  = "44+, A2s+, K7s+, Q9s+, J9s+, T8s+, 97s+, 87s, 76s, 65s, A9o+, KTo+, QTo+, JTo"
+CO  = "22+, A2s+, K4s+, Q7s+, J8s+, T8s+, 97s+, 86s+, 75s+, 65s, 54s, A7o+, K9o+, Q9o+, J9o+, T9o"
+BTN = "22+, A2s+, K2s+, Q2s+, J5s+, T6s+, 96s+, 85s+, 74s+, 64s+, 53s+, 43s, A2o+, K7o+, Q8o+, J8o+, T8o+, 98o"
+SB  = "22+, A2s+, K2s+, Q5s+, J7s+, T7s+, 96s+, 86s+, 75s+, 65s, 54s, A4o+, K9o+, Q9o+, J9o+, T9o"
+BB  = "77+, ATs+, KTs+, QJs, AJo+, KQo"   # raising over limpers; otherwise the BB checks
+
+[call_raise]   # facing exactly one raise: flat call with these
+default = "TT-22, AQs-ATs, KJs+, QJs, JTs, T9s, 98s, AQo"
+BTN     = "JJ-22, AQs-A9s, KTs+, QTs+, J9s+, T9s, 98s, 87s, 76s, AJo+, KQo"
+SB      = "QQ-88, AQs, AJs, KQs"   # the SB mostly 3-bets or folds
+BB      = "JJ-22, AQs-A2s, K2s+, Q6s+, J7s+, T7s+, 96s+, 85s+, 75s+, 64s+, 53s+, 43s, AJo-A7o, K9o+, Q9o+, J9o+, T9o, 98o, 87o"
+
+[three_bet]    # facing exactly one raise: re-raise with these (checked before call_raise)
+default = "QQ+, AKs, AKo, A5s, A4s"
+BTN     = "QQ+, AJs+, AKo, KQs, A5s, A4s"
+SB      = "JJ+, AQs+, AQo+, KQs, A5s-A3s"
+BB      = "JJ+, AQs+, AQo+, KQs, A5s-A3s"
+
+[call_3bet]    # facing a 3-bet or more: call with these
+default = "QQ-TT, AQs, AJs, KQs, JTs"
+
+[four_bet]     # facing a 3-bet or more: 4-bet / shove with these (checked before call_3bet)
+default = "KK+, AKs, AKo"
+
+[call_allin]   # facing a preflop shove or a raise costing 40%+ of our stack: call with these
+default = "TT+, AQs+, AKo"   # four_bet hands go all-in; a chart without this section uses four_bet

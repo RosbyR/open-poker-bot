@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Live play: hand histories and traces name other players and show their hands
+logs/
+
+# Learned state from live play (includes per-opponent profiles)
+data/learners*.json
+data/opponent_profiles.json
+
+# Third-party dataset: download it instead (see README)
+external/
+
+# Notes compiled from the Open Poker docs; read the live docs instead
+OPEN_POKER_BOT_SPEC.md
+
+# Secrets, just in case
+.env
+*.key

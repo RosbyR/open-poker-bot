@@ -1,0 +1,772 @@
+{
+ "contexts": {
+  "kt:flop|IP|facing": {
+   "G": {
+    "aggressor": 0.05572922048685741,
+    "cautious": -0.03500197938326987,
+    "pot_odds": -0.018061701221169034,
+    "push_fold": -0.021944924432010876,
+    "value": -0.022351432268116884
+   },
+   "S": {
+    "aggressor": 1.4471567966262275,
+    "cautious": -0.23239015147479147,
+    "pot_odds": -0.0024066339006456883,
+    "push_fold": -0.44786803171336165,
+    "value": 0.6949377662660604
+   },
+   "cum_loss": {
+    "aggressor": 25.1269820346601,
+    "cautious": 32.67863484626315,
+    "pot_odds": 31.027453373228074,
+    "push_fold": 32.543482397409186,
+    "value": 25.639608852204297
+   },
+   "cum_mix_loss": 26.33413883128633,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 56
+  },
+  "kt:flop|IP|unopened": {
+   "G": {
+    "aggressor": 0.023698873157763024,
+    "cautious": -0.0042350023701854785,
+    "pot_odds": -0.004003320828280601,
+    "push_fold": -0.0012853351412100448,
+    "value": -0.018764831760192342
+   },
+   "S": {
+    "aggressor": 0.9923773544698886,
+    "cautious": -0.2042562896510274,
+    "pot_odds": -0.011358165362173774,
+    "push_fold": -0.353053957385836,
+    "value": -0.16805387302219682
+   },
+   "cum_loss": {
+    "aggressor": 20.639938356508733,
+    "cautious": 23.481667850214208,
+    "pot_odds": 22.81844007358631,
+    "push_fold": 24.80952380952381,
+    "value": 21.945257302341805
+   },
+   "cum_mix_loss": 21.615213732086747,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 32
+  },
+  "kt:flop|OOP|facing": {
+   "G": {
+    "aggressor": 0.016131758530816907,
+    "cautious": -0.019839624709324634,
+    "pot_odds": -0.008934160820750594,
+    "push_fold": -0.06476197184247652,
+    "value": 0.04184275842947448
+   },
+   "S": {
+    "aggressor": 2.3711246535384305,
+    "cautious": 0.3663576977315754,
+    "pot_odds": -0.003719342564501633,
+    "push_fold": -0.038180563141082,
+    "value": 1.6641855552134357
+   },
+   "cum_loss": {
+    "aggressor": 114.25711671615522,
+    "cautious": 127.3294984906289,
+    "pot_odds": 123.81217258296476,
+    "push_fold": 128.38408673927736,
+    "value": 113.75866032662965
+   },
+   "cum_mix_loss": 115.39758515656061,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 267
+  },
+  "kt:flop|OOP|unopened": {
+   "G": {
+    "aggressor": 0.010472564286736753,
+    "cautious": -0.004412503213209755,
+    "pot_odds": -0.003195149760605395,
+    "push_fold": -0.008580049199972984,
+    "value": -0.009961193524616992
+   },
+   "S": {
+    "aggressor": 1.43836958446301,
+    "cautious": -0.40726039310407625,
+    "pot_odds": -0.04590767907595655,
+    "push_fold": -0.03153027951153307,
+    "value": -0.07820359752174051
+   },
+   "cum_loss": {
+    "aggressor": 121.76250610029338,
+    "cautious": 136.92253296734032,
+    "pot_odds": 130.99859612624027,
+    "push_fold": 140.18868947728092,
+    "value": 126.99248383100391
+   },
+   "cum_mix_loss": 123.2008756847565,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 265
+  },
+  "kt:preflop|IP|unopened": {
+   "G": {
+    "aggressor": -0.0018061876784242743,
+    "cautious": -0.0009235974397520228,
+    "pot_odds": -0.0009365256627801802,
+    "push_fold": -0.0009226841864337207,
+    "range": 0.0012784963451397278,
+    "value": -0.0008339273202274982
+   },
+   "S": {
+    "aggressor": -0.024083929478122747,
+    "cautious": -0.007785131103226384,
+    "pot_odds": -0.0033209657517180562,
+    "push_fold": -0.004910225267247674,
+    "range": 0.48187024638562476,
+    "value": -0.07056068000491142
+   },
+   "cum_loss": {
+    "aggressor": 85.88025699863087,
+    "cautious": 87.9933479840086,
+    "pot_odds": 87.91713569144657,
+    "push_fold": 87.96929485342902,
+    "range": 84.6180616519173,
+    "value": 87.7684719415908
+   },
+   "cum_mix_loss": 85.09993189830293,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 181
+  },
+  "kt:preflop|IP|vs_3bet": {
+   "G": {
+    "aggressor": 0.07891600753191286,
+    "cautious": -0.0035120107964096447,
+    "pot_odds": -0.0019912465325467622,
+    "push_fold": -0.004688946052521632,
+    "range": -0.03476554468479559,
+    "value": 0.019578558995161956
+   },
+   "S": {
+    "aggressor": 4.525773380918595,
+    "cautious": -0.10106800607102001,
+    "pot_odds": -0.059667296824940715,
+    "push_fold": -0.08797095515708278,
+    "range": 0.3993566420992428,
+    "value": -0.04746714572670405
+   },
+   "cum_loss": {
+    "aggressor": 144.6162574633242,
+    "cautious": 157.2912121380683,
+    "pot_odds": 156.08617870495257,
+    "push_fold": 156.4749264046189,
+    "range": 155.75056245832724,
+    "value": 153.07946699475647
+   },
+   "cum_mix_loss": 148.71648688681915,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 337
+  },
+  "kt:preflop|IP|vs_raise": {
+   "G": {
+    "aggressor": 0.0075111068251481,
+    "cautious": 0.0031448386017446533,
+    "pot_odds": 0.0031413550500566253,
+    "push_fold": 0.0031409392139297738,
+    "range": -0.00946844404719333,
+    "value": 0.004599637372973616
+   },
+   "S": {
+    "aggressor": 2.4058133428787185,
+    "cautious": 0.2409789300650927,
+    "pot_odds": 0.23530726038561617,
+    "push_fold": 0.23483689346753184,
+    "range": 0.35800220788222514,
+    "value": 0.24737947168811364
+   },
+   "cum_loss": {
+    "aggressor": 155.78785582311818,
+    "cautious": 159.6254744565626,
+    "pot_odds": 159.5816462523304,
+    "push_fold": 159.58211661924847,
+    "range": 161.1405287479933,
+    "value": 159.43055560909397
+   },
+   "cum_mix_loss": 158.08181866731812,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 398
+  },
+  "kt:preflop|OOP|unopened": {
+   "G": {
+    "aggressor": 0.003393515341163776,
+    "cautious": -0.0008747886929788381,
+    "pot_odds": -0.0010489463157266961,
+    "push_fold": -0.0010056529641954948,
+    "range": -0.0008807393614713643,
+    "value": -0.0010908983695231697
+   },
+   "S": {
+    "aggressor": 2.3728018681699297,
+    "cautious": -0.018097351884934255,
+    "pot_odds": -0.04968017637831427,
+    "push_fold": -0.00018690979817738966,
+    "range": 0.35187196615019234,
+    "value": -0.0009114474830781473
+   },
+   "cum_loss": {
+    "aggressor": 944.3320280954983,
+    "cautious": 962.9712763515897,
+    "pot_odds": 960.1209374569543,
+    "push_fold": 960.7653101385517,
+    "range": 949.7616851432358,
+    "value": 960.7728100895202
+   },
+   "cum_mix_loss": 946.7048299636681,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 1927
+  },
+  "kt:preflop|OOP|vs_3bet": {
+   "G": {
+    "aggressor": 0.06917143047101418,
+    "cautious": -0.021280168049187885,
+    "pot_odds": -0.013971826985213518,
+    "push_fold": -0.009084848427698836,
+    "range": -0.023307900895835437,
+    "value": -0.005993557227348588
+   },
+   "S": {
+    "aggressor": 5.541060018895941,
+    "cautious": -0.42594150613545056,
+    "pot_odds": -0.48181591827632664,
+    "push_fold": -0.4473990457302055,
+    "range": 0.9451309444695949,
+    "value": 1.157942719233551
+   },
+   "cum_loss": {
+    "aggressor": 328.8640416479043,
+    "cautious": 357.65076871959064,
+    "pot_odds": 352.43368587194146,
+    "push_fold": 354.4172731620311,
+    "range": 344.66808045414484,
+    "value": 340.96875000390247
+   },
+   "cum_mix_loss": 333.7596656270557,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 762
+  },
+  "kt:preflop|OOP|vs_raise": {
+   "G": {
+    "aggressor": 0.06582714417526075,
+    "cautious": -0.024227801902717883,
+    "pot_odds": -0.019217898798650268,
+    "push_fold": -0.001418694817807675,
+    "range": -0.025369085543608897,
+    "value": -0.020021437696878714
+   },
+   "S": {
+    "aggressor": 6.944673774824524,
+    "cautious": 0.19942976145624264,
+    "pot_odds": 0.2710678407631369,
+    "push_fold": 0.2690790579202383,
+    "range": -0.1676770660289963,
+    "value": 0.2041423855333565
+   },
+   "cum_loss": {
+    "aggressor": 679.2417766297932,
+    "cautious": 700.6974595769894,
+    "pot_odds": 698.1582658706275,
+    "push_fold": 696.3241055670226,
+    "range": 719.5947589880622,
+    "value": 695.0183885605358
+   },
+   "cum_mix_loss": 686.186450404618,
+   "names": [
+    "range",
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.125,
+    "cautious": 0.125,
+    "pot_odds": 0.125,
+    "push_fold": 0.125,
+    "range": 0.375,
+    "value": 0.125
+   },
+   "t": 1641
+  },
+  "kt:river|IP|facing": {
+   "G": {
+    "aggressor": -0.007775551468134386,
+    "cautious": -0.004118244473799178,
+    "pot_odds": -0.0003662151402323302,
+    "push_fold": 0.011692247131256227,
+    "value": -0.0031842653826571784
+   },
+   "S": {
+    "aggressor": -0.5490827645357458,
+    "cautious": 0.36153961547703173,
+    "pot_odds": -0.03761365989905632,
+    "push_fold": 0.5094333046477099,
+    "value": -0.5793009820167313
+   },
+   "cum_loss": {
+    "aggressor": 2.223752319033906,
+    "cautious": 1.1478985062655924,
+    "pot_odds": 2.1478985062655926,
+    "push_fold": 1.0000048170949143,
+    "value": 2.1835335410483676
+   },
+   "cum_mix_loss": 1.5094381217426243,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 9
+  },
+  "kt:river|IP|unopened": {
+   "G": {
+    "aggressor": 0.021446639232547936,
+    "cautious": -0.0011274761781677393,
+    "pot_odds": -0.010066836535936596,
+    "push_fold": -0.0011274761781677393,
+    "value": -0.013148745157104277
+   },
+   "S": {
+    "aggressor": 0.5269445672197851,
+    "cautious": -0.44295967015485743,
+    "pot_odds": -0.0652986423641631,
+    "push_fold": -0.44295967015485743,
+    "value": 0.2946896310460156
+   },
+   "cum_loss": {
+    "aggressor": 2.564787986546057,
+    "cautious": 4.0,
+    "pot_odds": 3.200365724539348,
+    "push_fold": 4.0,
+    "value": 2.7970429227198266
+   },
+   "cum_mix_loss": 3.0917325537658424,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 10
+  },
+  "kt:river|OOP|facing": {
+   "G": {
+    "aggressor": -0.01100727864840302,
+    "cautious": 0.00010107981087616928,
+    "pot_odds": -0.0031013954367291813,
+    "push_fold": -0.010340673321828302,
+    "value": 0.012060511592371778
+   },
+   "S": {
+    "aggressor": 0.6661159791742267,
+    "cautious": 0.32146895800059866,
+    "pot_odds": -0.279540684758707,
+    "push_fold": 0.08486686312873706,
+    "value": 1.1234882193133369
+   },
+   "cum_loss": {
+    "aggressor": 13.773433826681627,
+    "cautious": 14.830418963992878,
+    "pot_odds": 15.792913000254117,
+    "push_fold": 15.415465587350518,
+    "value": 13.304129406523096
+   },
+   "cum_mix_loss": 14.402716145652237,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 42
+  },
+  "kt:river|OOP|unopened": {
+   "G": {
+    "aggressor": 0.03977700932991394,
+    "cautious": -0.03821515665989781,
+    "pot_odds": -0.016742613515703525,
+    "push_fold": -0.04307264704103393,
+    "value": 0.018799590799801903
+   },
+   "S": {
+    "aggressor": 2.195617233880366,
+    "cautious": -0.3733948452497415,
+    "pot_odds": -0.4841910260161535,
+    "push_fold": -0.3532687084585993,
+    "value": 1.1832423105254235
+   },
+   "cum_loss": {
+    "aggressor": 20.011062892305016,
+    "cautious": 28.44738545267456,
+    "pot_odds": 26.513501281485983,
+    "push_fold": 31.0,
+    "value": 20.85226105409455
+   },
+   "cum_mix_loss": 22.035503364619963,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 72
+  },
+  "kt:turn|IP|facing": {
+   "G": {
+    "aggressor": -0.008579107726950195,
+    "cautious": -0.020104336470406353,
+    "pot_odds": -0.006340327108428358,
+    "push_fold": -0.011985706089390688,
+    "value": 0.02544602554692905
+   },
+   "S": {
+    "aggressor": 0.43590778474940994,
+    "cautious": -0.0279733985041806,
+    "pot_odds": 0.005037766468575632,
+    "push_fold": 0.015514712374193506,
+    "value": 0.6812914839633394
+   },
+   "cum_loss": {
+    "aggressor": 10.145292857917823,
+    "cautious": 12.640926682735813,
+    "pot_odds": 11.365389452027046,
+    "push_fold": 12.146765682421156,
+    "value": 9.899909158703894
+   },
+   "cum_mix_loss": 10.581200642667232,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 30
+  },
+  "kt:turn|IP|unopened": {
+   "G": {
+    "aggressor": -0.01778899388778147,
+    "cautious": -0.02448596663669485,
+    "pot_odds": 0.020215193680678555,
+    "push_fold": -0.04254209854289919,
+    "value": 0.016854022561716413
+   },
+   "S": {
+    "aggressor": 0.4840310003689575,
+    "cautious": -0.04746205755205084,
+    "pot_odds": 0.8220141465799038,
+    "push_fold": 0.3439108888730745,
+    "value": 1.119321648909227
+   },
+   "cum_loss": {
+    "aggressor": 4.326399006891338,
+    "cautious": 5.125,
+    "pot_odds": 3.971926791268384,
+    "push_fold": 6.214610883015231,
+    "value": 4.396623571712848
+   },
+   "cum_mix_loss": 4.793940937848288,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 14
+  },
+  "kt:turn|OOP|facing": {
+   "G": {
+    "aggressor": 0.007427011906674474,
+    "cautious": -0.010239638063393463,
+    "pot_odds": -0.007417758986558972,
+    "push_fold": -0.044481030201958933,
+    "value": 0.04952199666050053
+   },
+   "S": {
+    "aggressor": 1.2343165916899328,
+    "cautious": 0.9170597083975102,
+    "pot_odds": -0.13677968385493267,
+    "push_fold": -0.03168271273586672,
+    "value": 1.640536627066994
+   },
+   "cum_loss": {
+    "aggressor": 30.91821402369589,
+    "cautious": 34.30802863305722,
+    "pot_odds": 34.66140136175196,
+    "push_fold": 34.18327347246317,
+    "value": 30.455985650910815
+   },
+   "cum_mix_loss": 32.09652227797781,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 92
+  },
+  "kt:turn|OOP|unopened": {
+   "G": {
+    "aggressor": 0.046497490891821036,
+    "cautious": -0.04961542510126656,
+    "pot_odds": -0.03289020196721151,
+    "push_fold": -0.05489014215307659,
+    "value": 0.06477409531382126
+   },
+   "S": {
+    "aggressor": 1.97745814925123,
+    "cautious": 0.37297621312000184,
+    "pot_odds": 0.45462171560777587,
+    "push_fold": -0.26843198860305745,
+    "value": 2.12068015981089
+   },
+   "cum_loss": {
+    "aggressor": 54.68137858493489,
+    "cautious": 67.85815566317824,
+    "pot_odds": 59.70657043656616,
+    "push_fold": 77.12202380952381,
+    "value": 54.53815657437521
+   },
+   "cum_mix_loss": 56.658836734186096,
+   "names": [
+    "pot_odds",
+    "value",
+    "aggressor",
+    "cautious",
+    "push_fold"
+   ],
+   "prior": {
+    "aggressor": 0.2,
+    "cautious": 0.2,
+    "pot_odds": 0.2,
+    "push_fold": 0.2,
+    "value": 0.2
+   },
+   "t": 127
+  }
+ },
+ "opponents": {
+  "maniac_3": {
+   "faced": 10891.0,
+   "hands": 5000.0,
+   "pfr": 3142.0,
+   "vpip": 4913.0
+  },
+  "nit_4": {
+   "faced": 5744.0,
+   "folded": 4573.0,
+   "hands": 5000.0,
+   "pfr": 513.0,
+   "vpip": 518.0
+  },
+  "random_5": {
+   "faced": 9151.0,
+   "folded": 1509.0,
+   "hands": 4999.0,
+   "pfr": 2839.0,
+   "vpip": 4087.0
+  },
+  "station_2": {
+   "faced": 15543.0,
+   "hands": 5000.0,
+   "pfr": 0.0,
+   "vpip": 4916.0
+  },
+  "tag_1": {
+   "faced": 5931.0,
+   "folded": 4746.0,
+   "hands": 5000.0,
+   "pfr": 532.0,
+   "vpip": 764.0
+  }
+ },
+ "version": 1
+}
